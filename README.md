@@ -32,39 +32,31 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Sveriges Riksbank — 29 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by Sveriges Riksbank — 21 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | SEK | middle | 6.82125 |
-| BRL | SEK | middle | 1.86037 |
-| CAD | SEK | middle | 7.18093 |
-| CHF | SEK | middle | 12.23982 |
-| CNY | SEK | middle | 1.5372 |
-| CZK | SEK | middle | 0.45869 |
-| DKK | SEK | middle | 1.49966 |
-| EUR | SEK | middle | 11.208 |
-| GBP | SEK | middle | 13.42211 |
-| HKD | SEK | middle | 1.30669 |
-| HUF | SEK | middle | 0.03031 |
+| AUD | SEK | middle | 6.81595 |
+| BRL | SEK | middle | 1.8546 |
+| CAD | SEK | middle | 7.22129 |
+| CHF | SEK | middle | 12.27139 |
+| CNY | SEK | middle | 1.54984 |
+| CZK | SEK | middle | 0.46016 |
+| DKK | SEK | middle | 1.50289 |
+| EUR | SEK | middle | 11.232 |
+| GBP | SEK | middle | 13.45311 |
+| HKD | SEK | middle | 1.31636 |
+| HUF | SEK | middle | 0.03039 |
 | IDR | SEK | middle | 0.00056 |
-| ILS | SEK | middle | 3.09092 |
-| INR | SEK | middle | 0.10999 |
-| ISK | SEK | middle | 0.08169 |
-| JPY | SEK | middle | 0.06412 |
-| KRW | SEK | middle | 0.00766 |
-| MXN | SEK | middle | 0.52424 |
-| MYR | SEK | middle | 2.48129 |
-| NOK | SEK | middle | 1.04895 |
-| NZD | SEK | middle | 5.6068 |
-| PHP | SEK | middle | 0.16051 |
-| PLN | SEK | middle | 2.50862 |
-| RON | SEK | middle | 2.09742 |
-| SGD | SEK | middle | 7.93094 |
-| THB | SEK | middle | 0.30148 |
-| TRY | SEK | middle | 0.20141 |
-| USD | SEK | middle | 10.22908 |
-| ZAR | SEK | middle | 0.59005 |
+| ISK | SEK | middle | 0.08187 |
+| JPY | SEK | middle | 0.06459 |
+| KRW | SEK | middle | 0.00775 |
+| NOK | SEK | middle | 1.0484 |
+| NZD | SEK | middle | 5.59641 |
+| RON | SEK | middle | 2.1016 |
+| SGD | SEK | middle | 7.98238 |
+| THB | SEK | middle | 0.30418 |
+| TRY | SEK | middle | 0.20291 |
 
 </details>
 
