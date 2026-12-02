@@ -32,31 +32,39 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-30 by Sveriges Riksbank — 21 rates. Updated 2026-11-30.</summary>
+<summary>Table as text: published 2026-12-01 by Sveriges Riksbank — 29 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | SEK | middle | 6.81595 |
-| BRL | SEK | middle | 1.8546 |
-| CAD | SEK | middle | 7.22129 |
-| CHF | SEK | middle | 12.27139 |
-| CNY | SEK | middle | 1.54984 |
-| CZK | SEK | middle | 0.46016 |
-| DKK | SEK | middle | 1.50289 |
-| EUR | SEK | middle | 11.232 |
-| GBP | SEK | middle | 13.45311 |
-| HKD | SEK | middle | 1.31636 |
-| HUF | SEK | middle | 0.03039 |
+| AUD | SEK | middle | 6.82558 |
+| BRL | SEK | middle | 1.84734 |
+| CAD | SEK | middle | 7.2 |
+| CHF | SEK | middle | 12.17883 |
+| CNY | SEK | middle | 1.54022 |
+| CZK | SEK | middle | 0.45966 |
+| DKK | SEK | middle | 1.49805 |
+| EUR | SEK | middle | 11.196 |
+| GBP | SEK | middle | 13.40148 |
+| HKD | SEK | middle | 1.30969 |
+| HUF | SEK | middle | 0.03038 |
 | IDR | SEK | middle | 0.00056 |
-| ISK | SEK | middle | 0.08187 |
-| JPY | SEK | middle | 0.06459 |
-| KRW | SEK | middle | 0.00775 |
-| NOK | SEK | middle | 1.0484 |
-| NZD | SEK | middle | 5.59641 |
-| RON | SEK | middle | 2.1016 |
-| SGD | SEK | middle | 7.98238 |
-| THB | SEK | middle | 0.30418 |
-| TRY | SEK | middle | 0.20291 |
+| ILS | SEK | middle | 3.16477 |
+| INR | SEK | middle | 0.11097 |
+| ISK | SEK | middle | 0.0816 |
+| JPY | SEK | middle | 0.06421 |
+| KRW | SEK | middle | 0.00773 |
+| MXN | SEK | middle | 0.52421 |
+| MYR | SEK | middle | 2.48364 |
+| NOK | SEK | middle | 1.0477 |
+| NZD | SEK | middle | 5.58766 |
+| PHP | SEK | middle | 0.16098 |
+| PLN | SEK | middle | 2.5202 |
+| RON | SEK | middle | 2.09545 |
+| SGD | SEK | middle | 7.94888 |
+| THB | SEK | middle | 0.30338 |
+| TRY | SEK | middle | 0.20193 |
+| USD | SEK | middle | 10.26497 |
+| ZAR | SEK | middle | 0.59195 |
 
 </details>
 
