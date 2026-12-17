@@ -32,39 +32,39 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-16 by Sveriges Riksbank — 29 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-17 by Sveriges Riksbank — 29 rates. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | SEK | middle | 6.79812 |
-| BRL | SEK | middle | 1.84599 |
-| CAD | SEK | middle | 7.35302 |
-| CHF | SEK | middle | 12.19011 |
-| CNY | SEK | middle | 1.58241 |
-| CZK | SEK | middle | 0.46366 |
-| DKK | SEK | middle | 1.52071 |
-| EUR | SEK | middle | 11.3685 |
-| GBP | SEK | middle | 13.55248 |
-| HKD | SEK | middle | 1.35568 |
-| HUF | SEK | middle | 0.03094 |
-| IDR | SEK | middle | 0.00058 |
-| ILS | SEK | middle | 3.14342 |
-| INR | SEK | middle | 0.11532 |
-| ISK | SEK | middle | 0.08322 |
-| JPY | SEK | middle | 0.06555 |
-| KRW | SEK | middle | 0.00786 |
-| MXN | SEK | middle | 0.53466 |
-| MYR | SEK | middle | 2.54028 |
-| NOK | SEK | middle | 1.04909 |
-| NZD | SEK | middle | 5.66781 |
-| PHP | SEK | middle | 0.16586 |
-| PLN | SEK | middle | 2.54426 |
-| RON | SEK | middle | 2.12611 |
-| SGD | SEK | middle | 8.15297 |
-| THB | SEK | middle | 0.31247 |
-| TRY | SEK | middle | 0.2071 |
-| USD | SEK | middle | 10.6208 |
-| ZAR | SEK | middle | 0.60095 |
+| AUD | SEK | middle | 6.81589 |
+| BRL | SEK | middle | 1.84997 |
+| CAD | SEK | middle | 7.32978 |
+| CHF | SEK | middle | 12.18609 |
+| CNY | SEK | middle | 1.57836 |
+| CZK | SEK | middle | 0.46277 |
+| DKK | SEK | middle | 1.51629 |
+| EUR | SEK | middle | 11.3355 |
+| GBP | SEK | middle | 13.51911 |
+| HKD | SEK | middle | 1.35101 |
+| HUF | SEK | middle | 0.031 |
+| IDR | SEK | middle | 0.00057 |
+| ILS | SEK | middle | 3.14587 |
+| INR | SEK | middle | 0.11466 |
+| ISK | SEK | middle | 0.0831 |
+| JPY | SEK | middle | 0.06566 |
+| KRW | SEK | middle | 0.00787 |
+| MXN | SEK | middle | 0.53297 |
+| MYR | SEK | middle | 2.5303 |
+| NOK | SEK | middle | 1.05349 |
+| NZD | SEK | middle | 5.6477 |
+| PHP | SEK | middle | 0.16498 |
+| PLN | SEK | middle | 2.54359 |
+| RON | SEK | middle | 2.1191 |
+| SGD | SEK | middle | 8.13047 |
+| THB | SEK | middle | 0.31095 |
+| TRY | SEK | middle | 0.20627 |
+| USD | SEK | middle | 10.58305 |
+| ZAR | SEK | middle | 0.59862 |
 
 </details>
 
